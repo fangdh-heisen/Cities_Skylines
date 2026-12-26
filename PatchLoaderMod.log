@@ -1,0 +1,18 @@
+[Info     ]@    0:0008686 | Logging started [Saturday, 26 December 2026 21:56:35]
+[Info     ]@    0:0016290 | Detected game version 1.21.2 from string [1.21.2-f5]
+[Info     ]@    0:0424607 | Creating ConfigManager located in [F:\2【游戏】\Steam\steamapps\common\Cities_Skylines\PatchLoader.Config.xml]
+[Info     ]@    0:0440307 | Instantiating WindowsDoorstopManager
+[Info     ]@    0:0446078 | Updating Upgrade state
+[Info     ]@    0:0451479 | Loading config from [F:\2【游戏】\Steam\steamapps\common\Cities_Skylines\PatchLoader.Config.xml]
+[Info     ]@    0:0547377 | Calculated Hash 88fcbe634fe023a020fe533814da7840 expected 88fcbe634fe023a020fe533814da7840
+[Info     ]@    0:0552983 | Updated state to [Latest]
+[Info     ]@    0:0557694 | Loading Doorstop config
+[Info     ]@    0:0561752 | Doorstop config found! Parsing...
+[Info     ]@    0:0565163 | Loader config parsing complete. Status: [enabled] Loader assembly path [F:\2【游戏】\Steam\steamapps\workshop\content\255710\2041457644\PatchLoader\PatchLoader.dll])
+[Info     ]@    0:0570774 | Test if workshop path update is required
+[Info     ]@    0:0579616 | Workshop path: F:\2【游戏】\Steam\steamapps\workshop\content\255710
+[Info     ]@    0:0582314 | Loading config from [F:\2【游戏】\Steam\steamapps\common\Cities_Skylines\PatchLoader.Config.xml]
+[Info     ]@    0:0585874 | Loading config from [F:\2【游戏】\Steam\steamapps\common\Cities_Skylines\PatchLoader.Config.xml]
+[Info     ]@    0:0591481 | PatchLoader is in the latest version, no action required
+[Info     ]@   11:6923463 | Statuses:
+
